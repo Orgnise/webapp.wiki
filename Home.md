@@ -1,4 +1,4 @@
-Welcome to the pulse wiki! Below is app walkthrough.
+Welcome to the pulse app walkthrough.
 
 #### Login
 <img src="https://user-images.githubusercontent.com/37103237/214518195-cab03d65-5bce-4dbd-bc95-13975f051700.png" width="720px"/>
